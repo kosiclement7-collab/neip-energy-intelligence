@@ -175,3 +175,22 @@ https://neip-backend.vercel.app
 
 **API Health Check:**  
 https://neip-backend.vercel.app/api/health
+## 12. Credits and Data Sources
+
+### Mapping
+- Leaflet — interactive mapping library.
+- OpenStreetMap — map tiles.
+- geoBoundaries — administrative boundary data for Nigeria.
+
+### Database and Backend
+- Supabase — PostgreSQL database and authentication.
+- Node.js and Express — backend API.
+
+### Visualisation
+- React — frontend interface.
+- Chart.js — charts and data visualisation, where used.
+
+### Data Classification
+The current dataset is synthetic demonstration data and is not official Nigerian energy statistics.
+
+All external datasets and libraries remain subject to their respective licences and attribution requirements.
