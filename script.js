@@ -559,9 +559,7 @@ async function loadUploadHistory(token) {
 
     const data = await response.json();
 
-setUploadHistoryError(
-  "DEBUG RESPONSE: " + JSON.stringify(data)
-);
+setUploadHistoryError("");
 
     if (!response.ok) {
       throw new Error(
